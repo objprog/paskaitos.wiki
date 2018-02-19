@@ -1,4 +1,4 @@
-### Šakojimas (angl. branch) ir suliejimas (angl. merge)
+## Šakojimas (angl. branch) ir suliejimas (angl. merge)
 
 | Command | Description |
 | ------- | ----------- |
