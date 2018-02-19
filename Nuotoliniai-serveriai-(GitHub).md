@@ -1,4 +1,4 @@
-### Dalintis ir atnaujinti (Git) projektus su nuotoliniais serveriais ([GitHub](http://www.github.com/), [GitLab](http://www.gitlab.com/), [Bitbucket](https://bitbucket.org/) ir pan.)
+## Dalintis ir atnaujinti (Git) projektus su nuotoliniais serveriais ([GitHub](http://www.github.com/), [GitLab](http://www.gitlab.com/), [Bitbucket](https://bitbucket.org/))
 
 | Git komanda | Paaiškinimas |
 | ----------- | ------------ |
