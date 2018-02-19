@@ -3,3 +3,15 @@
 **Praktinės užduotys**
 * [[1-oji užduotis]]
 * [[2-oji užduotis]]
+
+<a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
+
+**Git pradžiamokslis**
+
+* [[Įvadas]]
+* [[Naujas projektas]]
+* [[Bazinės komandos]]
+* [[Git serveriai]]
+* [[Darbas su GitHub]]
+* [[Šakojimas ir suliejimas]]
+* [[Naudingos nuorodos]]
