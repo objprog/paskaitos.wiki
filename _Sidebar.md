@@ -10,7 +10,6 @@
 
 * [[Pradedame dirbti su Git]]
 * [[Bazinės komandos]]
-* [[Git serveriai]]
-* [[Darbas su GitHub]]
+* [[Nuotoliniai serveriai (GitHub)]]
 * [[Šakojimas ir suliejimas]]
 * [[Naudingos nuorodos]]
