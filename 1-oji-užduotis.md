@@ -1,5 +1,9 @@
 # 1-oji praktinė užduotis: įrėmintas pasisveikinimas
 
+# Turinys
+[Užduoties formuluotė](#Užduoties-formuluotė)
+
+
 ## Užduoties formuluotė
 
 Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti** _įrėmintą pasisveikinimą_:
@@ -27,76 +31,3 @@ Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti
 
  - Modifikuokite versiją `(v0.2)` taip, kad nereiktų kiekvienos eilutės saugoti atskirame kintamajame.
  - Realizuokite galimybę keisti rėmelio dydį.
-
-## Realizacijos pavyzdys `(v0.1)`
-
-```cpp
-#include <iostream>
-#include <string>
-int main() {
-  std::cout << "Koks Jūsų vardas: ";
-  std::string vardas;
-  std::cin >> vardas;  
-  const std::string sveikinimas = "Sveikas, " + vardas + "!";
-  const std::string tarpai(sveikinimas.size(), ' ');
-  const std::string antra = "* " + tarpai + " *";
-  const std::string pirma(antra.size(), '*');
-  std::cout << std::endl;
-  std::cout << pirma << std::endl;
-  std::cout << antra << std::endl;
-  std::cout << "* " << sveikinimas << " *" << std::endl;
-  std::cout << antra << std::endl;  // Ketvirta sutampa su antra
-  std::cout << pirma << std::endl;  // Penkta sutampa su pirma
-  return 0;
-}
-```
----
-
-## Komentarai
-
-- Daugelis `C++` priemonių, pvz., įvesties ir išvesties valdymas (__input-output__), yra standartinės bibliotekos (__standard library__), o ne pagrindinės kalbos (__core language__) dalis
-- Šis skirtumas yra svarbus, nes pagrindinė kalba yra visada prieinama, tačiau turime paprašyti (naudojant `#include`) standartinės bibliotekos dalių, kurias norite naudoti:
-
-```cpp
-    #include <iostream>
-    #include <string>
-```
-
- - `<iostream>` pavadinimas `#include` direktyvoje kreipiasi į standartinės bibliotekos antraštę (__standard header__).
-
- - Pirmasis reiškinys, esantis pagrindinėje `main()` funkcijoje: 
-
-```cpp
-    std::cout << "Koks Jūsų vardas: ";
-```
-
- - Šis reiškinys naudoja standartinės bibliotekos išvesties operatorių `<<`, tam kad parašyti __"Koks Jūsų vardas: "__ į standartinę išvestį. 
- - `std::` kintamojo vardo pradžioje pažymi, kad naudojamas vardas (`cout`) yra deklaruotas `iostream` header’yje, vardų srityje (__namespace__), pavadintoje `std`.
- - Galiausiai `std::cout` reiškia standartinį išvesties srautą. Tai `C++` realizacija, kurios pagalba išvedame informaciją į išorinį šaltinį (pvz. monitorių).
-
-__Kaip manote: koks yra kintamojo `std::cout` tipas?__
-
----
-
-## Realizacijos pavyzdys (`v0.2`)
-
-Vienintelis skirtumas palyginus su `v0.1` yra vietoj reiškinio:
-
-```cpp
-    const std::string sveikinimas = "Sveikas, " + vardas + "!";
-```
-
-turime reiškinį, kuris atpažįsta lytį pagal paskutinę raidę:
-
-```cpp
-    std::string sveikinimas;
-    if (vardas.back() == 's') {  // .back() nuo C++11
-      sveikinimas = "Sveikas, " + vardas + "!";
-    } else {
-      sveikinimas = "Sveika, " + vardas + "!";
-    }
-```
-
----
-
-## Realizacijos pavyzdys (`v1.0`)
