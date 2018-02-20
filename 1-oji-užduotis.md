@@ -12,22 +12,21 @@ Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti
 ***********************
 ```
 
-# Reikalavimai versijai `(v0.1)`
+## Reikalavimai versijai `(v0.1)`
 
  - __Pirmoje eilutėje__ prasideda _rėmelis_, kuris yra seka * simbolių, ir kurio plotis priklauso nuo vartotojo vardo, pasisveikinimo "Sveikas, ", tarpo ir * simbolių pradžioje ir pabaigoje.
  - __Antroji eilutė__ prasideda ir baigiasi * simboliu, o vidus užpildytas reikiamu skaičiumi tarpo simbolių.
  - __Trečioji eilutė__ susideda iš *, tarpo, pasisveikinimo, tarpo ir *.
  - __Kervirta ir penkta__ eilutės bus analogiškos __antrąjai__ ir __pirmąjąi__.
 
----
+## Reikalavimai versijai `(v0.2)`
 
-## Reikalavimai versijoms `(v0.2)` ir `(v1.0)`
+ - Modifikuokite versiją `(v0.1)` taip, kad jeigu vartotojas yra moteris, tuomet vietoj __"Sveikas, "__ rašytų __"Sveika, "__.
 
- - `(v0.2)` Modifikuokite programą (`v0.1`) taip, kad jeigu vartotojas yra moteris, tuomet vietoj __"Sveikas, "__ rašytų __"Sveika, "__.
+## Reikalavimai versijai `(v1.0)`
 
- - `(v1.0)` Modifikuokite programą taip, kad nereiktų kiekvienos eilutės saugoti atskirame kintamajame, t.y., tik pasisveikinimo tekstas tūri būti saugomas jam skirtame kintamajame.
-
----
+ - Modifikuokite versiją `(v0.2)` taip, kad nereiktų kiekvienos eilutės saugoti atskirame kintamajame.
+ - Realizuokite galimybę keisti rėmelio dydį.
 
 ## Realizacijos pavyzdys `(v0.1)`
 
