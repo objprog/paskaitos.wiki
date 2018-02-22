@@ -19,7 +19,9 @@
  - _n_ atliktų __namų darbų__ (`nd`) rezultatus (10-balėje sistemoje), o taip pat galutinio __egzamino__ (`egz`) rezultatą.
 - Tuomet iš šių duomenų, suskaičiuoja galutinį balą (`galutinis`):
 
+```
 galutinis = 0.4 * vidurkis + 0.6 * egzaminas
+```
 
 <a name="reik-versijai-0.1"/>
 
