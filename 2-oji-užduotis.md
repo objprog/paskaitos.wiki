@@ -20,13 +20,20 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.1"/>
 
-## Reikalavimai versijai (v0.1)
+## Reikalavimai versijai (v0.1) (Terminas: 2018-02-22)
 
- - Pagal užduoties reikalavimus relizuokite programą ir atspausdinkite ekrane aktualią informaciją: 
+ 1. Pagal užduoties reikalavimus relizuokite programą ir atspausdinkite ekrane aktualią informaciją: 
     - studento vardą ir pavardę, 
     - namų darbų ir egzamino rezultatus
     - bei galutinį balą __dviejų skaičių po kablelio tikslumu__ 
- - Papildykite programą, kad vietoj __vidurkio__ būtų galima naudoti __medianą__.
+ 2. Papildykite programą, kad vietoj __vidurkio__ būtų galima naudoti __medianą__.
+ 3. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus.
+    Šią užduotį (papildymą) realizuoti reiktų dviem būdais:
+    - naudojant masyvus.
+    - naudojant `vector` ar kito tipo konteinerį.
+
+    T.y. galite sukurti du atskirus (`*.cpp`) failus, tačiau vėliau jau dirbkite tik su realizacija, kurioje naudojate vector'ius. 
+ 4. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
 
 <a name="versijos-0.1-kurimas"/>
 
