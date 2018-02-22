@@ -4,13 +4,135 @@
 
 - [Užduoties formuluotė](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
+- [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
 <a name="formuluote"/>
 
-## Užduoties formuluotė
+## Praktinės užduoties formuluotė
 
+- Parašykite programą, kuri nuskaito šiuos studentų duomenis:
+ - __vardą__ ir __pavardę__
+ - _n_ atliktų __namų darbų__ (`nd`) rezultatus (10-balėje sistemoje), o taip pat galutinio __egzamino__ (`egz`) rezultatą.
+- Tuomet iš šių duomenų, suskaičiuoja galutinį balą (`galutinis`):
+
+galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.1"/>
 
-### Reikalavimai versijai (v0.1)
+## Reikalavimai versijai (v0.1)
+
+ - Pagal užduoties reikalavimus relizuokite programą ir atspausdinkite ekrane aktualią informaciją: 
+    - studento vardą ir pavardę, 
+    - namų darbų ir egzamino rezultatus
+    - bei galutinį balą __dviejų skaičių po kablelio tikslumu__ 
+ - Papildykite programą, kad vietoj __vidurkio__ būtų galima naudoti __medianą__.
+
+<a name="versijos-0.1-kurimas"/>
+
+## Versijos (v0.1) kūrimas
+
+#### Skaičių po kablelio tikslumo valdymas
+
+- `<iomanip>` antraštės (header) faile deklaruotas manipuliatorius `setprecision`, kuris leidžia kontroliuoti kiek reikšmingų skaitmenų išvedima informacija naudotų.
+- Kai naudojame `endl`, kuris taip pat yra manipuliatorius, mums nereikia įtraukti `<iomanip>` antraštės. __Kodėl?
+
+#### std::setprecision pavyzdys ([http://en.cppreference.com/w/cpp/io/manip/setprecision](http://en.cppreference.com/w/cpp/io/manip/setprecision))
+
+```cpp
+#include <iostream>
+#include <iomanip>
+#include <cmath>
+#include <limits>
+int main() {
+    const long double pi = std::acos(-1.L);
+    std::cout << "default precision (6): " << pi << '\n'
+              << "std::setprecision(10): " << std::setprecision(10) << pi << '\n'
+              << "max precision:         " 
+              << std::setprecision(std::numeric_limits<long double>::digits10 + 1) << pi << '\n';
+}
+```
+
+```console
+default precision (6): 3.14159
+std::setprecision(10): 3.141592654
+max precision:         3.141592653589793239
+```
+
+#### EOF (end-of-file) signalas
+
+- Vienas iš būdų, kaip užbaigti duomenų įvedimą (cikle) yra __end-of-file (EOF)__ signalo pasiuntimas. 
+- Skirtingos `C++` realizacijos siūlo skirtingus būdus kaip tokį signalą į programą pasiūsti. Labiausiai paplitęs būdas yra:
+  - pradėti naują eilutę (spaudžiame `Enter`)
+  - tuomet spaudžiame `Ctrl+z` (Windows) arba `Ctrl+d` (Unix).
+
+
+#### EOF (end-of-file) pavyzdžiai ([https://stackoverflow.com/questions/4533063/how-does-ifstreams-eof-work](https://stackoverflow.com/questions/4533063/how-does-ifstreams-eof-work))
+
+```cpp
+while(!cin.eof()) { // EOF false čia
+    cin >> x;       // kai nuskaityti nepavyksta, EOF tampa true
+    // use x        // naudojame x, nors nieko nenuskaitėme
+}
+```
+__vs.__ 
+
+```cpp
+while(cin >> x) {  // Bando nuskaityti į x, grąžina false kai nepavyksta
+                   // ciklą vykdys tik kai nuskaityti pavyko
+}
+```
+
+#### while (cin >> x) reiškinio analizė
+
+Norint nuskaityti reikšmę į __x__ ir patikrinti ar pavyko:
+
+```cpp
+if (cin >> x) {/*...*/}
+```
+Tai ekvivalentu:
+
+```cpp
+cin >> x;
+if (cin) { /* ... */ }
+```
+
+Todėl `cin` naudojimas __if__ ar __while__  sąlygose ekvivalentus: ar paskutinis bandymas nuskaityti iš `cin buvo sėkmingas.
+
+^ When we use cin >> x as a condition, we aren't just testing the condition; we are also reading a value into x as a side effect. 
+
+
+#### Kada skaitymas iš srauto (`cin`) gali būti nesėkmingas?
+
+- Mes galėjome pasiekti įvesties failo pabaigą.
+- Galbūt susidūrėme su įvestimi, nesuderinama su kintamojo tipu, kurį bandome perskaityti, pvz., taip gali atsitikti, jei mes bandome perskaityti `int` bet reikšmė yra nėra skaičius.
+- Sistemoje gali būti aptikta įvesties įrangos gedimas.
+
+Visais šiais atvejais: naudojant sąlygoje `cin` reikšmę reikš `false`.
+
+
+#### Nežinomo skaičiaus namų darbų (nd) nuskaitymas
+
+```cpp
+  int n = 0;         // nd skaitiklis
+  double suma = 0.;  // nd įverčių suma
+  double x;          // kintamasis į kurį nuskaityti
+  /* invariantas: iki šiol nuskaitėme `n' nd rezultatų, 
+                  ir jų įverčių suma lygi `suma' */
+  while (cin >> x) {
+    ++n;        // reikalauja pirmoji dalis invarianto
+    suma += x;  // reikalauja antroji dalis invarianto
+  }
+```
+
+#### Rezultatų spausdinimas 2 skaičių po kablelio tikslumu
+
+```cpp
+  // išsaugome numatytąjį (default) tikslumą
+  streamsize prec = cout.precision(); // C++11: auto prec
+  cout << "Galutinis balas yra " << setprecision(3)
+       << 0.6 * egzaminas + 0.4 * suma / n
+       << setprecision(prec) << endl; 
+```
+
+Pastaba: Vietoje `setprecision(prec)` galima naudoti: `cout.precision(prec);`
