@@ -6,6 +6,7 @@
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
 - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
 - [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
+- [Reikalavimai versijai (v0.4)](#reik-versijai-0.4)
 - [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
@@ -65,6 +66,7 @@ Pocius      Paulius     z.zz                 q.qq
   - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras
   - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. __header__ (*.h)) failus, t.y. tokiu būdu turėtumete projekte turėti kelis `*.cpp` failus, kaip ir kelis `*.h` failus.
  8. Kur tikslinga, panaudokite išimčių valdymą (angl. __Exception Handling__)
+
 ```cpp 
 try {  // išimtys yra apdorojamos žemiau
        // kodas, kuris atlieka tam tikras užduotis
@@ -73,6 +75,17 @@ try {  // išimtys yra apdorojamos žemiau
 }
 ```
  __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
+
+<a name="reik-versijai-0.4"/>
+
+### Reikalavimai versijai (v0.4) (Preliminarus terminas: 2018-03-08)
+
+ 9. Programos veikimo greičio (spartos) analizė:
+  - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
+  - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
+  - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
+ 10. Patobulinkite (jeigu reikia v0.1 realizaciją) ir sugeneruokite keturis atsitiktinius studentų failus, sudarytus iš: 10, 100, 1000, 10000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
+ 11. Išmatuokite (kuo tiksliau) programos veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
 
 <a name="versijos-0.1-kurimas"/>
 
