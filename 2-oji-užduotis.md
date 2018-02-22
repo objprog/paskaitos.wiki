@@ -5,6 +5,7 @@
 - [Užduoties formuluotė](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
 - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
+- [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
 - [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
@@ -55,6 +56,23 @@ Pocius      Paulius     z.zz                 q.qq
 ...
 ```
 **Reikalavimai output’ui**: studentai turi būtui surūšiuoti pagal vardus (ar pavardes) ir stulpeliai būtų gražiai "išlygiuoti". 
+
+<a name="reik-versijai-0.3"/>
+
+### Reikalavimai versijai (v0.3) (Preliminarus terminas: 2018-03-01)
+
+ 7. Atlikite versijos (v0.2) kodo reorganizavimą (refactoring'ą):
+  - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras
+  - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. __header__ (*.h)) failus, t.y. tokiu būdu turėtumete projekte turėti kelis `*.cpp` failus, kaip ir kelis `*.h` failus.
+ 8. Kur tikslinga, panaudokite išimčių valdymą (angl. __Exception Handling__)
+```cpp 
+try {  // išimtys yra apdorojamos žemiau
+       // kodas, kuris atlieka tam tikras užduotis
+    } catch (std::exception& e) {
+      // kodas, kuris apdoroja išimtis
+}
+```
+ __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
 
 <a name="versijos-0.1-kurimas"/>
 
