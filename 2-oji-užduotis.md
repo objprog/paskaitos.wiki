@@ -4,6 +4,7 @@
 
 - [Užduoties formuluotė](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
+- [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
 - [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
@@ -20,7 +21,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.1"/>
 
-## Reikalavimai versijai (v0.1) (Terminas: 2018-02-22)
+### Reikalavimai versijai (v0.1) (Terminas: 2018-02-22)
 
  1. Pagal užduoties reikalavimus relizuokite programą ir atspausdinkite ekrane aktualią informaciją: 
     - studento vardą ir pavardę, 
@@ -34,6 +35,26 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
     T.y. galite sukurti du atskirus (`*.cpp`) failus, tačiau vėliau jau dirbkite tik su realizacija, kurioje naudojate vector'ius. 
  4. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
+
+<a name="reik-versijai-0.2"/>
+
+### Reikalavimai versijai (v0.2) (Terminas: 2018-02-27)
+
+ 5. Papildykite (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failų, t.y., sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
+```
+Pavardė     Vardas      ND1  ND2   ND3  ND4  ND5  Egzaminas
+Pocius      Paulius     8    9     10   6    10   9
+Makevičius  Augustinas  7    10    8    5    4    6
+...
+```
+6. Papildykite programą taip, nuskaičiuos duomenis iš failo, galutinis rezultatas (output’as) pleriminariai atrodytų taip:
+```
+Pavardė     Vardas      Galutinis-vidurkis   Galutinis-mediana
+Makevičius  Augustinas  x.xx                 y.yy
+Pocius      Paulius     z.zz                 q.qq
+...
+```
+**Reikalavimai output’ui**: studentai turi būtui surūšiuoti pagal vardus (ar pavardes) ir stulpeliai būtų gražiai "išlygiuoti". 
 
 <a name="versijos-0.1-kurimas"/>
 
