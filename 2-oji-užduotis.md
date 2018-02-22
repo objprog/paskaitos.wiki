@@ -63,8 +63,8 @@ Pocius      Paulius     z.zz                 q.qq
 ### Reikalavimai versijai (v0.3) (Preliminarus terminas: 2018-03-01)
 
  7. Atlikite versijos (v0.2) kodo reorganizavimą (refactoring'ą):
-  - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras
-  - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. __header__ (*.h)) failus, t.y. tokiu būdu turėtumete projekte turėti kelis `*.cpp` failus, kaip ir kelis `*.h` failus.
+    - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras
+    - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. __header__ (*.h)) failus, t.y. tokiu būdu turėtumete projekte turėti kelis `*.cpp` failus, kaip ir kelis `*.h` failus.
  8. Kur tikslinga, panaudokite išimčių valdymą (angl. __Exception Handling__)
 
 ```cpp 
@@ -81,9 +81,9 @@ try {  // išimtys yra apdorojamos žemiau
 ### Reikalavimai versijai (v0.4) (Preliminarus terminas: 2018-03-08)
 
  9. Programos veikimo greičio (spartos) analizė:
-  - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
-  - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
-  - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
+    - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
+    - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
+    - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
  10. Patobulinkite (jeigu reikia v0.1 realizaciją) ir sugeneruokite keturis atsitiktinius studentų failus, sudarytus iš: 10, 100, 1000, 10000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
  11. Išmatuokite (kuo tiksliau) programos veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
 
