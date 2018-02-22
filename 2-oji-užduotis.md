@@ -34,7 +34,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
  2. Papildykite programą, kad vietoj __vidurkio__ būtų galima naudoti __medianą__.
  3. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus.
     Šią užduotį (papildymą) realizuoti reiktų dviem būdais:
-    - naudojant masyvus.
+    - naudojant `C` masyvus.
     - naudojant `vector` ar kito tipo konteinerį.
 
     T.y. galite sukurti du atskirus (`*.cpp`) failus, tačiau vėliau jau dirbkite tik su realizacija, kurioje naudojate vector'ius. 
