@@ -118,6 +118,18 @@ std::setprecision(10): 3.141592654
 max precision:         3.141592653589793239
 ```
 
+#### Rezultatų spausdinimas 2 skaičių po kablelio tikslumu
+
+```cpp
+  // išsaugome numatytąjį (default) tikslumą
+  streamsize prec = cout.precision(); // C++11: auto prec
+  cout << "Galutinis balas yra " << setprecision(3)
+       << 0.6 * egzaminas + 0.4 * suma / n
+       << setprecision(prec) << endl; 
+```
+
+P.s. Kaip surandama `suma` žr. [Nežinomo skaičiaus namų darbų (nd) nuskaitymas](#nd-skaiciavimas) skyriuje.
+
 #### EOF (end-of-file) signalas
 
 - Vienas iš būdų, kaip užbaigti duomenų įvedimą (cikle) yra __end-of-file (EOF)__ signalo pasiuntimas. 
@@ -169,6 +181,7 @@ Todėl `cin` naudojimas __if__ ar __while__  sąlygose ekvivalentus: ar paskutin
 
 Visais šiais atvejais: naudojant sąlygoje `cin` reikšmę reikš `false`.
 
+<a name="nd-skaiciavimas"/>
 
 #### Nežinomo skaičiaus namų darbų (nd) nuskaitymas
 
@@ -183,15 +196,3 @@ Visais šiais atvejais: naudojant sąlygoje `cin` reikšmę reikš `false`.
     suma += x;  // reikalauja antroji dalis invarianto
   }
 ```
-
-#### Rezultatų spausdinimas 2 skaičių po kablelio tikslumu
-
-```cpp
-  // išsaugome numatytąjį (default) tikslumą
-  streamsize prec = cout.precision(); // C++11: auto prec
-  cout << "Galutinis balas yra " << setprecision(3)
-       << 0.6 * egzaminas + 0.4 * suma / n
-       << setprecision(prec) << endl; 
-```
-
-Pastaba: Vietoje `setprecision(prec)` galima naudoti: `cout.precision(prec);`
