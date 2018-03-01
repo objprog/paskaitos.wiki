@@ -94,10 +94,13 @@ try {  // išimtys yra apdorojamos žemiau
 
 ### Reikalavimai versijai (v0.5) (Preliminarus terminas: 2018-03-13)
  
- 12. Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais __privalote__ naudoti tuos pačius sugeneruotus *.txt failus) priklausomai nuo naudojamo konteinerio: 
-   - [vector](http://en.cppreference.com/w/cpp/container/vector)
-   - [list](http://en.cppreference.com/w/cpp/container/list)
-   - [deque](http://en.cppreference.com/w/cpp/container/deque)
+ 12. Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais __privalote__ naudoti tuos pačius sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
+     - [vector](http://en.cppreference.com/w/cpp/container/vector)
+     - [list](http://en.cppreference.com/w/cpp/container/list)
+     - [deque](http://en.cppreference.com/w/cpp/container/deque)
+
+T.y., jeigu Jūs susikurėte struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki šiol naudojote `std::vector<Studentai>`, tai turite ištirti ar pasikeistų ir kaip pasikeistų sparta, jei naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
+
 
 <a name="versijos-0.1-kurimas"/>
 
