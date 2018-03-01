@@ -7,6 +7,7 @@
 - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
 - [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
 - [Reikalavimai versijai (v0.4)](#reik-versijai-0.4)
+- [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
 - [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
@@ -87,7 +88,16 @@ try {  // išimtys yra apdorojamos žemiau
     - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
     - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
  10. Patobulinkite (jeigu reikia v0.1 realizaciją) ir sugeneruokite keturis atsitiktinius studentų failus, sudarytus iš: 10, 100, 1000, 10000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
- 11. Išmatuokite (kuo tiksliau) programos veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
+ 11. Išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų sukūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
+
+<a name="reik-versijai-0.5"/>
+
+### Reikalavimai versijai (v0.5) (Preliminarus terminas: 2018-03-13)
+ 
+ 12. Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais __privalote__ naudoti tuos pačius sugeneruotus *.txt failus) priklausomai nuo naudojamo konteinerio: 
+   - [vector](http://en.cppreference.com/w/cpp/container/vector)
+   - [list](http://en.cppreference.com/w/cpp/container/list)
+   - [deque](http://en.cppreference.com/w/cpp/container/deque)
 
 <a name="versijos-0.1-kurimas"/>
 
