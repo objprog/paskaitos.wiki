@@ -63,7 +63,7 @@ Pocius      Paulius     z.zz                 q.qq
 
 <a name="reik-versijai-0.3"/>
 
-### Reikalavimai versijai (v0.3) (Preliminarus terminas: 2018-03-06)
+### Reikalavimai versijai (v0.3) (Terminas: 2018-03-06)
 
  7. Atlikite versijos (v0.2) kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras
