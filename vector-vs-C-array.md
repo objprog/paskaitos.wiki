@@ -257,3 +257,58 @@ Output'as:
 size() = 1000
 capacity() = 1000
 ```
+
+### C++ konteinerių naudojimas funkcijose parašytoje naudojant C API
+
+ - Kai `vector<int> v;` tai `v[0]` - nulinio elemento nuoroda (__reference__), o `&v[0]` - rodyklė (__pointer__) į tą elementą. 
+ - Vektoriaus elementai saugomi vientisame atminties bloke (kaip ir masyvo), todėl norint perduoti vektorių į `C API` funkciją, pvz.:
+
+ ```cpp
+ void oldFunc(const int* pInt, size_t nEl);
+ ```
+
+
+ - Į ją kreipiamės tokiu būdu:
+
+```cpp
+oldFunc(&v[0], v.size());
+```
+
+ - Vienintelė problema jei __v__ tuščias (`v.size()` = 0). Tuomet `&v[0]` yra rodyklę į tai kas neegzistuoja! - neapibrėžtas (__undefined__) rezultatas. Tokiu atveju reiktų:
+
+```cpp
+if (!v.empty()) { oldFunc(&v[0], v.size()); }
+```
+
+
+ - Tačiau šis būdas netinka vietoj `vector` naudojant `string`, nes:
+   - nėra garantijos, kad `string` elementai yra saugomi vientisame atminties bloke.
+    - nėra garantijos, kad `string` užsibaigia `null` ('\0') simboliu.
+ - Todėl `.c_str()` grąžina `const char*` tipo rodyklę, kuri rodo į C-stiliaus eilutę.
+
+Todėl jei C stiliaus kontekste:
+
+```cpp
+std::string s = "Tekstas";
+void oldFunc(const char* pString);
+```
+
+Tuomet į `oldFunc()` `string` turinį perduodame:
+
+```cpp
+oldFunc(s.c_str());
+```
+
+Tai veikia, nei jei `string` yra nulinio dydžio!
+
+
+Dar kartą pažiūrėkime į deklaracijas:
+
+```cpp
+void oldFunc(const int *pInt, size_t nEl);
+void oldFunc(const char *pString);
+```
+
+- Abiem atvejais perduodamos rodyklės į `const` rodykles. Tokiu atveju vektoriaus ar eilutės duomenys bus tik skaitomi - tai yra saugu!.
+
+__Kas nutiktų jei leistume modifikuoti__?
