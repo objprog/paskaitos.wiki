@@ -7,7 +7,7 @@
 <a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
 
 **Naudingi patarimai**
-* [[vector-vs-array]]
+* [[vector-vs-C-array]]
 
 **Git pradžiamokslis**
 
