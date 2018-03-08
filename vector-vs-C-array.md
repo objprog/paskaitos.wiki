@@ -221,3 +221,39 @@ Output'as:
 size() = 1000
 capacity() = 2000
 ```
+
+Kai visi elementai buvo įtraukti, atlaisviname perteklių su `shrink_to_fit()`:
+
+```cpp
+vector<int> v;
+v.reserve(2000);
+for (int i = 1; i <= 1000; ++i) {
+	v.push_back(i);
+}
+v.shrink_to_fit();  // Nuo C++11
+printStats(v);
+```
+
+Output'as:
+```
+size() = 1000
+capacity() = 1000
+```
+
+Norint pasiekti analogišką rezultatą `C++03/C++98` priemonėmis, galime panaudoti `swap()` triuką:
+
+```cpp
+vector<int> v;
+v.reserve(2000);
+for (int i = 1; i <= 1000; ++i) {
+	v.push_back(i);
+}
+vector<int>(v.begin(), v.end()).swap(v);  // C++03 `versija` shrink_to_fit
+printStats(v);
+```
+
+Output'as:
+```
+size() = 1000
+capacity() = 1000
+```
