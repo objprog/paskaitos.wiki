@@ -83,11 +83,12 @@ try {  // išimtys yra apdorojamos žemiau
 
 ### Reikalavimai versijai (v0.4) (Preliminarus terminas: 2018-03-13)
 
- 9. Programos veikimo greičio (spartos) analizė:
-    - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
-    - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
-    - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
- 10. Patobulinkite (jeigu reikia v0.1 realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
+__Programos veikimo greičio (spartos) analizė:__
+
+ 9. Patobulinkite (jeigu reikia v0.1 realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
+ 10. Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
+      - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
+      - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
  11. Išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų sukūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
 
 <a name="reik-versijai-0.5"/>
