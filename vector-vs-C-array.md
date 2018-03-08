@@ -111,7 +111,7 @@ void printStats(const vector<int>& coll) {
 } 
 #endif
 ```
-
+Tuomet:
 ```cpp
 #include "mano_funkcijos.h"
 int main() {
@@ -128,9 +128,96 @@ int main() {
     printStats(c);
 }
 ```
-
+Outuput'as:
 ```
 Pradžioje:    coll = { 1 2 3 },     size() = 3, capacity() = 3
 Po resize(5): coll = { 1 2 3 0 0 }, size() = 5, capacity() = 6
 Po resize(2): coll = { 1 2 },       size() = 2, capacity() = 6
+```
+
+### reserve() funkcija
+
+`reserve(Container::size_type n)` padidina konteinerio talpą iki _n_, kai `n > capacity()`.
+ - Jei `n < capacity()`, `vector` tai ignoruoja, bet `string` gali sumažinti talpą iki `max{size(), n}`, tačiau paties `string` dydis nesikeičia.
+ - `reserve()` niekada nekeičia elementų konteineryje skaičiaus (`size()`).
+
+```cpp
+#include "mano_funkcijos.h"
+int main() {
+    std::vector<int> c = {1, 2, 3};
+    printElements(c);
+    printStats(c);
+    c.reserve(5);
+    std::cout << "Po reserve() iki 5: \n";
+    printElements(c);
+    printStats(c);
+    c.reserve(2);
+    std::cout << "Po reserve() iki 2: \n";
+    printElements(c);
+    printStats(c);
+}
+```
+Output'as:
+```
+Pradžioje:     coll = { 1 2 3 }, size() = 3, capacity() = 3
+Po reserve(5): coll = { 1 2 3 }, size() = 3, capacity() = 5
+Po reserve(2): coll = { 1 2 3 }, size() = 3, capacity() = 5
+```
+
+#### Svarbus skirtumas tarp resize() ir reserve()
+
+- `resize()` - inicializuoja vektoriaus elementus:
+
+```cpp
+std::vector vi;
+vi.resize(4);
+vi[0] = 10; // Viskas OK
+```
+- `reserve()` - išskiria vietos, be inicializavimo:
+
+```cpp
+std::vector vi;
+vi.reserve(4);
+vi[0] = 10; // Undefined rezultatas
+```
+
+### reserve() - sparta!
+
+- Reikia visada naudoti `reserve()` kai elementų skaičius žinomas iš anksto. Neefektyvu:
+
+```cpp
+vector<int> v;
+for (int i = 1; i <= 1000; ++i) {
+	v.push_back(i);
+}
+```
+
+Nes jei `capacity()` auga dvigubai: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024 - tai šio ciklo metu atmintis perskirstoma 11 kartų! 
+
+Tačiau naudojant `reserve()`:
+
+```cpp
+vector<int> v;
+v.reserve(1000);
+for (int i = 1; i <= 1000; ++i) {
+	v.push_back(i);
+}
+```
+
+__atminties perskirstymas neatliekamas ne karto!__
+
+Jei iš anksto nežinome elementų skaičiaus, rezervuojame "_pakankamai daug_" talpos: 
+
+```cpp
+vector<int> v;
+v.reserve(2000);
+for (int i = 1; i <= 1000; ++i) {
+	v.push_back(i);
+}
+printStats(v);
+```
+Output'as:
+```
+size() = 1000
+capacity() = 2000
 ```
