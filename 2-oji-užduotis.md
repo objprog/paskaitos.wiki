@@ -38,7 +38,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     - naudojant `C` masyvus.
     - naudojant `vector` ar kito tipo konteinerį.
 
-    T.y. galite sukurti du atskirus (`*.cpp`) failus, tačiau vėliau jau dirbkite tik su realizacija, kurioje naudojate vector'ius. 
+    T.y. galite sukurti du atskirus (`*.cpp`) failus, tačiau __vėliau (nuo versijos v0.2) dirbkite tik su realizacija, kurioje naudojate vector'ius__. 
  4. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
 
 <a name="reik-versijai-0.2"/>
