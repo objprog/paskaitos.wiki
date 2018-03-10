@@ -3,6 +3,7 @@
 # Turinys
 
 - [Užduoties formuluotė](#formuluote)
+- [Vertinimo kriterijai](#vertinimas)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
 - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
 - [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
@@ -23,6 +24,21 @@
 ```
 galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 ```
+
+<a name="vertinimas"/>
+
+## Vertinimo kriterijai
+
+Iki versijos (`v0.5`) svarbiausia, kad Jūsų programos atliktų tai, kas yra prašoma užduotyse. Jeigu yra prašomą kažką naudoti, pvz. antraštės (__header__) failus ar iššimtis (__exceptions__) - vadinasi juos ir turite naudoti. Tačiau tikrai nebus baudžiama už tai, jeigu Jūsų realizacijos nebus labai efektyvios ar "modernios". Yra daug būdų, kaip tą patį rezultatą pasiekti, todėl Jūsų realizacijos yra vienas iš būdų. Per paskaitas mano parodomas, yra galbūt tas pats, o galbūt kitas būdas. Kolegos tą patį padaro galbūt dar kitais būdais - tikslas, kad kuo daugiau pabamdyti, pamatyti ir padiskutuoti, kas yra geriau tam tikrame konteksta. 
+
+Tuomet natūralus klausimas - o už ką gi bus baudžiama, jeigu svarbu kad veiktų? Ogi bus baudžiama už tai, jeigu veiks "bug'ovai" 😄 Pvz.:
+
+1. Kas nutiktų, jeigu ten kur reikia rankomis suvesti duomenis aš vietoj balo įvedu kažkokį kitą simbolį, pvz. "s" raidę? Ar Jūsų programa informuotų apie tokią situaciją?
+2. Kas nutiktų, jeigu neįvesčiau nė vieno namų darbų? Ar nesigautų dalyba iš nulio? 
+3. Kas nutiktų, jeigu studentų duomenų failas neegzistuoja?
+4. Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti `README` faile. 
+5. Už nustatytų terminų nesilaikymo.
+
 
 <a name="reik-versijai-0.1"/>
 
