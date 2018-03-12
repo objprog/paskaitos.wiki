@@ -33,10 +33,16 @@ Iki versijos (`v0.5`) svarbiausia, kad Jūsų programos atliktų tai, kas yra pr
 
 Tuomet natūralus klausimas - o už ką gi bus baudžiama, jeigu svarbu kad veiktų? Ogi bus baudžiama už tai, jeigu veiks "bug'ovai" 😄 Pvz.:
 
-1. Kas nutiktų, jeigu ten kur reikia rankomis suvesti duomenis aš vietoj balo įvedu kažkokį kitą simbolį, pvz. "s" raidę? Ar Jūsų programa informuotų apie tokią situaciją?
+1. Kas nutiktų, jeigu ten kur reikia rankomis suvesti duomenis aš vietoj balo įvedu kažkokį kitą simbolį, pvz. "s" raidę? Ar Jūsų programa neužlūžtų, o informuotų apie situaciją ir pagal ją priimtų atitinkamą sprendimą?
 2. Kas nutiktų, jeigu neįvesčiau nė vieno namų darbų? Ar nesigautų dalyba iš nulio? 
-3. Kas nutiktų, jeigu studentų duomenų failas neegzistuoja?
-4. Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti `README` faile. 
+3. Kas nutiktų, jeigu studentų duomenų failas neegzistuoja? Arba jame toje vietoje kur turi būti namų darbų/egzamino balai, būtų ne skaičius, o kitas simbolis, pvz. 'ss raidė?
+
+Tuomet bus vertinamas pačio darbo apipavidalinimas, t.y.:
+
+4. Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti ir pakomentuoti repozicijos `README.md` faile. 
+
+Galiausiai, bus atsižvelgiama į suplanuotų darbų atlikimo grafiko, t.y. bus baudžiama:
+
 5. Už nustatytų terminų nesilaikymo.
 
 
