@@ -133,10 +133,16 @@ T.y., jeigu Jūs susikurėte struktūrą __Studentai__ (ar kaip jūs ją pavadin
 
 __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas realizaciją.__ 
 
- 13. Išmatuokite programos veikimo spartą priklausomai nuo dalijimo strategijos:
+ 13. Visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
- - __1 strategija__: Bendro __studentai__ konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant du naujus konteinerius__: "__vargšiukų__" ir "__kietiakų__". Tokiu būdu tas pats studentas yra dvejuose konteineriuose: __studentai__ ir (__vargšiukai__ arba __kietiakai__). Nesunku pastebėti, kad tokia strategija yra neefektyvi užimamos atminties atžvilgiu, tačiau kaip dėl spartos priklausomai nuo konteinerio tipo?
+ - __1 strategija__: Bendro __studentai__ konteinerio (`vector`, `list` ir `deque` tipų) skaidymas (rūšiavimas) __panaudojant du naujus konteinerius__: "__vargšiukų__" ir "__kietiakų__". Tokiu būdu tas pats studentas yra dvejuose konteineriuose: __studentai__ ir (__vargšiukai__ arba __kietiakai__). Nesunku pastebėti, kad tokia strategija yra neefektyvi užimamos atminties atžvilgiu, tačiau kaip dėl spartos priklausomai nuo konteinerio tipo?
  - __2 strategija__: Bendro studentų konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant tik vieną naują konteinerią__: "__vargšiukai__". Tokiu būdu, jei studentas yra vargšiukas, jį turime  įkelti į "__vargšiukų__" konteinerį ir ištrinti ir bendro __studentai__ konteinerio. Tokiu būdu, __studentai__ konteineryje liks vien tik __kietiakai__. Atminties atveju tai efektyviau, tačiau dažni trynimai gali būti "_skausmingi_", ypač tam tikro tipo konteineriams.
+
+P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš šių dviejų strategijų, turėsite palyginti tris strategijas: Jūsų ir aukščiau aprašytas dvi strategijas.
+
+ 14. Coming soon :)
+
+ 15. Coming soon :)
 
 <a name="versijos-0.1-kurimas"/>
 
