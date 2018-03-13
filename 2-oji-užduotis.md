@@ -9,6 +9,7 @@
 - [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
 - [Reikalavimai versijai (v0.4)](#reik-versijai-0.4)
 - [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
+- [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 - [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 
@@ -103,7 +104,7 @@ try {  // išimtys yra apdorojamos žemiau
 
 <a name="reik-versijai-0.4"/>
 
-### Reikalavimai versijai (v0.4) (Preliminarus terminas: 2018-03-13)
+### Reikalavimai versijai (v0.4) (Terminas: 2018-03-13)
 
 __Programos veikimo greičio (spartos) analizė:__
 
@@ -116,6 +117,8 @@ __Programos veikimo greičio (spartos) analizė:__
 <a name="reik-versijai-0.5"/>
 
 ### Reikalavimai versijai (v0.5) (Preliminarus terminas: 2018-03-15)
+
+__Konteinerių testavimas.__
  
  12. Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais __privalote__ naudoti tuos pačius sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
      - [vector](http://en.cppreference.com/w/cpp/container/vector)
@@ -123,6 +126,17 @@ __Programos veikimo greičio (spartos) analizė:__
      - [deque](http://en.cppreference.com/w/cpp/container/deque)
 
 T.y., jeigu Jūs susikurėte struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki šiol naudojote `std::vector<Studentai>`, tai turite ištirti ar pasikeistų ir kaip pasikeistų sparta, jei naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
+
+<a name="reik-versijai-1.0"/>
+
+### Reikalavimai versijai (v1.0) (Preliminarus terminas: 2018-03-22)
+
+__Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas realizaciją.__ 
+
+ 13. Išmatuokite programos veikimo spartą priklausomai nuo dalijimo strategijos:
+
+ - __1 strategija__: Bendro __studentai__ konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant du naujus konteinerius__: "__vargšiukų__" ir "__kietiakų__". Tokiu būdu tas pats studentas yra dvejuose konteineriuose: __studentai__ ir (__vargšiukai__ arba __kietiakai__). Nesunku pastebėti, kad tokia strategija yra neefektyvi užimamos atminties atžvilgiu, tačiau kaip dėl spartos priklausomai nuo konteinerio tipo?
+ - __2 strategija__: Bendro studentų konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant tik vieną naują konteinerią__: "__vargšiukai__". Tokiu būdu, jei studentas yra vargšiukas, jį turime  įkelti į "__vargšiukų__" konteinerį ir ištrinti ir bendro __studentai__ konteinerio. Tokiu būdu, __studentai__ konteineryje liks vien tik __kietiakai__. Atminties atveju tai efektyviau, tačiau dažni trynimai gali būti "_skausmingi_", ypač tam tikro tipo konteineriams.
 
 <a name="versijos-0.1-kurimas"/>
 
