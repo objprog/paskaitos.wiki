@@ -116,7 +116,7 @@ __Programos veikimo greičio (spartos) analizė:__
 
 <a name="reik-versijai-0.5"/>
 
-### Reikalavimai versijai (v0.5) (Preliminarus terminas: 2018-03-15)
+### Reikalavimai versijai (v0.5) (Terminas: 2018-03-20)
 
 __Konteinerių testavimas.__
  
