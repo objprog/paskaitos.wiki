@@ -113,7 +113,7 @@ __Programos veikimo greičio (spartos) analizė:__
       - Studentai, kurie __surinko < 60%__ už namų darbų užduotis (“vargšiukai”, “nuskriaustukai” ir pan.)
       - Studentai, kurie __surinko >= 60%__ už namų darbų užduotis ("kietiakiai", "galvočiai" ir pan.) ir buvo prileisti prie egzamino.
 
-__P.s. Logiškesnė užduoties formuluotė būtų studentus dalinti į dvi kategorijas pagal galutinį balą, o ne namų darbų įvertį. Jeigu jau realizavote pagal namų darbus - palikite kaip yra, tačiau jeigu dar nedarėte - tuomet rūšiuokite pagal galutinį balą.__
+__P.s. Logiškesnė užduoties formuluotė būtų studentus dalinti į dvi kategorijas pagal galutinį balą, o ne namų darbų įvertį. Jeigu jau realizavote pagal namų darbus - palikite kaip yra, tačiau jeigu dar nedarėte - tuomet rūšiuokite pagal galutinį balą. Tuomet, kieno galutinis balas < 5.0, galėtume laikyti "vargšiuku", o tuos kieno >= 5.0 - "kietiakais".__
 
  11. Išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų sukūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais keturiais skirtingo dydžio duomenų failais.
 
