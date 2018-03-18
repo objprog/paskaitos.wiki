@@ -145,7 +145,12 @@ P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš š
 
  14. Coming soon :)
 
- 15. Coming soon :)
+ 15. Galutinėje versijoje turi būti pateikta:
+
+  - Tvarkinga __github__ repozicija, kurioje būtų tik source failai, t.y. jokių projekto "šiukšlių".
+  - `README.md` faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
+  - Parengta naudojimosi ir įdiegimo instrukcija (prie šito punkto dar papildysiu). 
+
 
 <a name="versijos-0.1-kurimas"/>
 
