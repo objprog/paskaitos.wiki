@@ -143,14 +143,28 @@ __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas realizacij
 
 P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš šių dviejų strategijų, turėsite palyginti tris strategijas: Jūsų ir aukščiau aprašytas dvi strategijas.
 
- 14. Coming soon :)
+ 14. Programos efektyvumas stipriai gali priklausyti ne tik nuo naudojamo konteinerio tipo, tačiau ir nuo naudojamų algoritmų. Susipažinkite su žemiau pateiktais algoritmais:
+
+ - `std::find`
+ - `std::find_if`
+ - `std::search` 
+ - `std::copy`
+ - `std::remove`
+ - `std::remove_if`
+ - `std::remove_copy`
+ - `std::remove_copy_if`
+ - `std::transform`
+ - `std::partition`
+ - `std::stable_partition`
+
+ir pabandykite pritaikyti tinkamus algoritmus studentų dalijimo procedūrai paspartinti (optimizuoti). Palyginkite programos veikimo spartą. Visą eksperimentą atlikite tik ant vieno fiksuoto konteinerio, pvz. __vektoriaus__.
 
  15. Galutinėje versijoje turi būti pateikta:
 
-  - Tvarkinga __github__ repozicija, kurioje būtų tik source failai, t.y. jokių projekto "šiukšlių".
+  - Tvarkinga __github__ repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE  "šiukšlių".
   - `README.md` faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
-  - Parengta naudojimosi ir įdiegimo instrukcija (prie šito punkto dar papildysiu). 
-
+  - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame `README.md` faile
+  - Parengta įdiegimo instrukcija, t.y. paruoštas __make__ `Makefile` (Unix OS atveju) arba __cmake__ `CMakeLists.txt` (Bet kokios OS atveju).
 
 <a name="versijos-0.1-kurimas"/>
 
