@@ -163,8 +163,8 @@ ir pabandykite pritaikyti tinkamus algoritmus studentų dalijimo procedūrai pas
 
   - Tvarkinga __github__ repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE  "šiukšlių".
   - `README.md` faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
-  - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame `README.md` faile
-  - Parengta įdiegimo instrukcija, t.y. paruoštas __make__ `Makefile` (Unix OS atveju) arba __cmake__ `CMakeLists.txt` (Bet kokios OS atveju).
+  - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame `README.md` faile.
+  - Parengta įdiegimo instrukcija, t.y. paruoštas __make__ `Makefile` (Unix OS atveju) arba __cmake__ `CMakeLists.txt` (bet kokiai OS).
 
 <a name="versijos-0.1-kurimas"/>
 
