@@ -157,7 +157,7 @@ P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš š
  - `std::partition`
  - `std::stable_partition`
 
-ir pabandykite pritaikyti tinkamus algoritmus studentų dalijimo procedūrai paspartinti (optimizuoti). Palyginkite programos veikimo spartą. Visą eksperimentą atlikite tik ant vieno fiksuoto konteinerio, pvz. __vektoriaus__.
+ir pabandykite pritaikyti tinkamus algoritmus studentų dalijimo procedūrai paspartinti (optimizuoti). Palyginkite programos veikimo spartą. Visą eksperimentą atlikite tik ant vieno fiksuoto konteinerio - __vektoriaus__.
 
  15. Galutinėje versijoje turi būti pateikta:
 
