@@ -16,7 +16,7 @@
 2. Susikuriate [github.com](github.com) trečiąjam darbui skirtą __naują tuščią__ repoziciją, pavadinkime fiktyviai: `https://github.com/USERNAME/SECOND-REPOSITORY`
 3. Susiejate __1-ąjame žingsnyje__ nusiklonintą/nusikopijuotą 2-ojo darbo repoziciją su __2-ąjame žingsnyje__ susikurta nauja repozicija, t.y. pakeičiame github adresą į naują repoziciją:                                  `git remote set-url origin https://github.com/USERNAME/SECOND-REPOSITORY.git`
 
-Išsamiau apie tai galite paskaityti: https://help.github.com/articles/changing-a-remote-s-url/
+Išsamiau dėl 3-ojo žingsnio galite paskaityti: https://help.github.com/articles/changing-a-remote-s-url/
 
 <a name="formuluote"/>
 
