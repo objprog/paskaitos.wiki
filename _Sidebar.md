@@ -3,6 +3,7 @@
 **Užduotys**
 * [[1-oji užduotis]]
 * [[2-oji užduotis]]
+* [[3-oji užduotis]]
 
 **Efektyvumo analizė**
 * [[vector-vs-C-array]]
