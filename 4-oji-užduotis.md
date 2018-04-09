@@ -6,6 +6,7 @@
 
 
 <a name="formuluote"/>
+
 ## Užduoties formuluotė
 
-Realizuokite pilnavertę alternatyvą [std::vector](http://en.cppreference.com/w/cpp/container/vector) konteineriui
+Realizuokite pilnavertę alternatyvą [std::vector](http://en.cppreference.com/w/cpp/container/vector) konteineriui.
