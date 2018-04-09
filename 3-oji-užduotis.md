@@ -1,6 +1,6 @@
-# Naujų duomenų tipų kūrimas
+# Vartotojo tipai
 
-# Turinys
+## Turinys
 
 - [Naujos git repozicijos kūrimas senosios pagrindu](#nauja-git-repozicija)
 - [Užduoties formuluotė](#formuluote)
