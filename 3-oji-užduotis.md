@@ -48,7 +48,7 @@ private:
   std::vector<double> nd_;
 // interfeisas
 public:
-  Studentas() : egzaminas(0) { }  // default konstruktorius
+  Studentas() : egzaminas_(0) { }  // default konstruktorius
   Studentas(std::istream& is);
   std::string vardas() const { return vardas_; }  // get'eriai, inline
   std::string pavarde() const { return pavarde_; }  // get'eriai, inline
