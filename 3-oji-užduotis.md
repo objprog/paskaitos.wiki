@@ -38,6 +38,7 @@ struct Studentas {
 atsižvelgdami į Jūsų pačių atliktą antrą užduotį susikurkite `Studentas` (`StudentoInfo`) `class`'ę:
 
 ```cpp
+// Studentas.h
 class Studentas {
 // realizacija
 private:
@@ -49,10 +50,10 @@ private:
 public:
   Studentas() : egzaminas(O) { }  // default konstruktorius
   Studentas::Studentas(std::istream& is) { readStudent(is); }
-  std::string vardas() const { return vardas; }
-  std::string pavarde() const { return pavarde; }
-  std::istream& readStudent(std::istream&);
-  double galBalas(double (*) (vector<double>) = mediana) const;
+  std::string vardas() const { return vardas; }  // get'eriai, inline
+  std::string pavarde() const { return pavarde; }  // get'eriai, inline
+  double galBalas(double (*) (vector<double>) = mediana) const;  // get'eriai
+  std::istream& readStudent(std::istream&);  // set'eriai
 };
 
 bool compare(const Studentas&, const Studentas&);
@@ -60,6 +61,15 @@ bool comparePagalPavarde(const Studentas&, const Studentas&);
 bool comparePagalEgza(const Studentas&, const Studentas&);
 
 ```
+
+Tuomet Studentas.cpp:
+
+```cpp
+std::istream& Studentas::readStudent(std::istream&) {
+  // Realizacija
+}
+```
+
 
 ### Motyvacija
 
