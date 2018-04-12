@@ -49,7 +49,7 @@ private:
 // interfeisas
 public:
   Studentas() : egzaminas(O) { }  // default konstruktorius
-  Studentas::Studentas(std::istream& is) { readStudent(is); }
+  Studentas(std::istream& is);
   std::string vardas() const { return vardas; }  // get'eriai, inline
   std::string pavarde() const { return pavarde; }  // get'eriai, inline
   double galBalas(double (*) (vector<double>) = mediana) const;  // get'eriai
@@ -65,6 +65,7 @@ bool comparePagalEgza(const Studentas&, const Studentas&);
 Tuomet Studentas.cpp:
 
 ```cpp
+Studentas::Studentas(std::istream& is) { readStudent(is); }
 std::istream& Studentas::readStudent(std::istream&) {
   // Realizacija
 }
