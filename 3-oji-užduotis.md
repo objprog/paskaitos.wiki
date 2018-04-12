@@ -1,4 +1,4 @@
-# Vartotojų sukurti tipai
+# Vartotojų sukurti tipai (Preliminarus terminas: 2018-04-17) 
 
 ## Turinys
 
@@ -28,8 +28,8 @@ Patobulinkite 2-ojo darbo realizaciją, t.y.:
 
 ```cpp
 struct Studentas {
-    string vardas;
-    string pavarde;
+    std::string vardas;
+    std::string pavarde;
     double egzaminas;
     std::vector<double> nd;
 };
@@ -42,16 +42,16 @@ atsižvelgdami į Jūsų pačių atliktą antrą užduotį susikurkite `Studenta
 class Studentas {
 // realizacija
 private:
-  string vardas;
-  string pavarde;
-  double egzaminas;
-  std::vector<double> nd;
+  std::string vardas_;
+  std::string pavarde_;
+  double egzaminas_;
+  std::vector<double> nd_;
 // interfeisas
 public:
-  Studentas() : egzaminas(O) { }  // default konstruktorius
+  Studentas() : egzaminas(0) { }  // default konstruktorius
   Studentas(std::istream& is);
-  std::string vardas() const { return vardas; }  // get'eriai, inline
-  std::string pavarde() const { return pavarde; }  // get'eriai, inline
+  std::string vardas() const { return vardas_; }  // get'eriai, inline
+  std::string pavarde() const { return pavarde_; }  // get'eriai, inline
   double galBalas(double (*) (vector<double>) = mediana) const;  // get'eriai
   std::istream& readStudent(std::istream&);  // set'eriai
 };
@@ -62,13 +62,18 @@ bool comparePagalEgza(const Studentas&, const Studentas&);
 
 ```
 
-Tuomet Studentas.cpp:
+Tuomet `Studentas.cpp`:
 
 ```cpp
-Studentas::Studentas(std::istream& is) { readStudent(is); }
-std::istream& Studentas::readStudent(std::istream&) {
-  // Realizacija
+Studentas::Studentas(std::istream& is) { 
+  readStudent(is); 
 }
+std::istream& Studentas::readStudent(std::istream&) {
+  // Realizacija ...
+}
+.
+.
+.
 ```
 
 
