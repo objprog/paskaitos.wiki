@@ -35,10 +35,10 @@ struct Studentas {
 };
 ```
 
-atsižvelgdami į Jūsų pačių atliktą antrą užduotį susikurkite `Studentas` (`StudentoInfo`) `class`'ę:
+atsižvelgdami į Jūsų pačių atliktą antrą užduotį susikurkite `Studentas` (`StudentoInfo`) `class`'ę, kurios header `Studentas.h` failas atrodytų pvz. :
 
 ```cpp
-// Studentas.h
+// Reikia includinti visas priklausomybes: <iostream>, <string>, <vector>, "mediana.h"
 class Studentas {
 // realizacija
 private:
