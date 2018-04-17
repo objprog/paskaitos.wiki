@@ -38,8 +38,8 @@ private:
 public:
   Studentas() : egzaminas_(0) { }  // default konstruktorius
   Studentas(std::istream& is);
-  std::string vardas() const { return vardas_; }  // get'eriai, inline
-  std::string pavarde() const { return pavarde_; }  // get'eriai, inline
+  inline std::string vardas() const { return vardas_; }    // get'eriai, inline
+  inline std::string pavarde() const { return pavarde_; }  // get'eriai, inline
   double galBalas(double (*) (vector<double>) = mediana) const;  // get'eriai
   std::istream& readStudent(std::istream&);  // set'eriai
 };
@@ -50,15 +50,32 @@ bool comparePagalEgza(const Studentas&, const Studentas&);
 
 ```
 
-Tuomet `Studentas.cpp`:
+Tuomet `Studentas.cpp` failas:
 
 ```cpp
+#include "Studentas.h"
+
+// konstruktoriaus realizacija
 Studentas::Studentas(std::istream& is) { 
-  readStudent(is); 
+  ::readStudent(is);  // kreipiasi ne į Studentas::readStudent, bet į globalią `readStudent` funkciją
 }
+
+// Studentas::galBalas realizacija
+double Studentas::galBalas(double (*) (vector<double>) = mediana) const {
+  // ...
+}
+
+// Studentas::readStudent realizacija
 std::istream& Studentas::readStudent(std::istream&) {
   // Realizacija ...
 }
+
+// Ne Studentas member funkcija, bet dirba su Studentas objektais, todėl realizacija čia
+bool compare(const Studentas&, const Studentas&) {
+  // realizacija 
+}
+
+// Realizacija likusių (member) funkcijų
 .
 .
 .
