@@ -57,7 +57,8 @@ Tuomet `Studentas.cpp` failas:
 
 // konstruktoriaus realizacija
 Studentas::Studentas(std::istream& is) { 
-  readStudent(is);  // kreipiasi į Studentas::readStudent; jei reiktų į globalią tuomet `::readStudent(is)`
+  // kreipiasi į Studentas::readStudent;
+  readStudent(is);  
 }
 
 // Studentas::galBalas realizacija
@@ -67,7 +68,8 @@ double Studentas::galBalas(double (*) (vector<double>) = mediana) const {
 
 // Studentas::readStudent realizacija
 std::istream& Studentas::readStudent(std::istream&) {
-  // Realizacija ...
+  // Member funkcijos realizacija paremta ankstesniojo 2-ojo darbo funkcija: 
+  // std::istream& readStudent(std::istream&, Studentas&)
 }
 
 // Ne Studentas member funkcija, bet dirba su Studentas objektais, todėl realizacija čia
