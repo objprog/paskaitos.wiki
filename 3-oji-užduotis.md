@@ -77,10 +77,11 @@ bool compare(const Studentas&, const Studentas&) {
   // realizacija 
 }
 
-// Realizacija likusių (member) funkcijų
-.
-.
-.
+/* Realizacija likusių (member) funkcijų
+ .
+ .
+ .
+*/
 ```
 
 __Motyvacija viso šito:__
