@@ -57,7 +57,7 @@ Tuomet `Studentas.cpp` failas:
 
 // konstruktoriaus realizacija
 Studentas::Studentas(std::istream& is) { 
-  ::readStudent(is);  // kreipiasi ne į Studentas::readStudent, bet į globalią `readStudent` funkciją
+  readStudent(is);  // kreipiasi į Studentas::readStudent; jei reiktų į globalią tuomet `::readStudent(is)`
 }
 
 // Studentas::galBalas realizacija
