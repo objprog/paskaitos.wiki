@@ -76,11 +76,9 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 ## Reikalavimai versijai (v0.1) (__Preliminarus terminas__: 2018-04-19)
 
 1. Realizuokite programą (`develop` branch'e) pagal aprašymą viršuje, bei palyginkite abiejų Jūsų programų: naudojančios `struct` iš ankstesniojo darbos ir naudojančios `class` tipo Studentus iš dabartinės realizacijos spartą (veikimo laiką) priklausomai nuo failo dydžio. Gautus rezultatus aprašykite `README.md` faile.
-2. Atlikite eksperimentinę analizę priklausomai nuo kompiliatoriaus optimizavimo lygio, nurodomo per flag'us: `O1, O2, O3`.
+2. Atlikite eksperimentinę analizę priklausomai nuo kompiliatoriaus optimizavimo lygio, nurodomo per flag'us: `O1, O2, O3` ir papildykite `README.md` failą gautais rezultatais su optimizavimo flag'ais.
 3. Galutinę versiją įliekite (__merge__) į `master` branch'ą ir push'inkite į GitHub'ą abu branchus: `master` ir `develop`.
 4. Padarykite `v0.1` releasą pagal ankstesnių darbo reikalavimus. 
-
-
 
 <a name="nauja-git-repozicija"/>
 
