@@ -23,7 +23,7 @@ struct Studentas {
 };
 ```
 
-atsižvelgdami į Jūsų pačių atliktą antrąją užduotį sukurkite `Studentas` (`StudentoInfo`) `class`'ę, kurios header `Studentas.h` failas atrodytų pvz. :
+atsižvelgdami į Jūsų pačių atliktą antrąją užduotį sukurkite `Studentas` (`StudentoInfo`) `class`'ę, kurios header `Studentas.h` (ar `Studentas.hpp`) failas atrodytų pvz. :
 
 ```cpp
 // Reikia includinti visas priklausomybes: <iostream>, <string>, <vector>, "mediana.h"
