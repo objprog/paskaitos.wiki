@@ -102,10 +102,11 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-0.2"/>
 
-## Reikalavimai versijai (v0.2) (__Preliminarus terminas__: 2018-05-03)
+## Reikalavimai versijai (v0.2) (__Terminas__: 2018-05-08)
 
 5. Realizuokite visus logiškus (ir tik juos!) operatorius Jūsų `Studentas` klasei.
 6. Sukurkite dokumentaciją panaudojant [Doxygen](www.doxygen.org/)
+7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją galima ir __būtina__ patobulinti.
 
 <a name="nauja-git-repozicija"/>
 
