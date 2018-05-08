@@ -4,7 +4,7 @@
 - Unit Testing'as užtikrina, kad visas kodas atitinka dizaino specifikacijas ir elgiasi, taip kaip buvu numatyta.
 - Jo tikslas - atskirti kiekvieną reikšmingą programos dalį ir parodyti, kad atskiros dalys veikia teisingai.
 
-# Kam mums reikalingas Unit Testing'o?
+# Kam mums reikalingas Unit Testing'as?
 
 - Norint nustatyti problemas kūrimo (_developinimo_) pradžioje
 - Palengvina kodo atnaujinimą
