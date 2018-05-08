@@ -27,7 +27,6 @@ for (int i = 1; i <= 10000; ++i)
 
 // Pradėti v2 užpildymo laiko matavimą
 Vector<int> v2;
-std::vector<int> v1;
 for (int i = 1; i <= 10000; ++i)
   v2.push_back(i);
 // Baigti v2 užpildymo laiko matavimą
