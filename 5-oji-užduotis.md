@@ -8,4 +8,4 @@
 
 ## Užduoties formuluotė
 
-Visi konteineriai, kuriuos mes naudojome iki šiol, buvo nuoseklūs konteineriai (_sequential containers_), t.y. jų tvarka išlieka tokia, kokia mes juos sudarome...
+Visi konteineriai, kuriuos mes naudojome (`vector`, `string` ir t.t.) iki šiol, buvo **nuoseklaus tipo konteineriai** (_sequential containers_), t.y. jų elementų pirminė tvarka yra tokia, kokia mes tuos elementus sudėjome į konteinerius.
