@@ -10,7 +10,7 @@
 
 **Efektyvumo analizė**
 * [[vector-vs-C-array]]
-* [[Konteineriu tipai]]
+* [[Konteinerių tipai]]
 * [[std::chrono]]
 * [[Unit Testing]]
 
