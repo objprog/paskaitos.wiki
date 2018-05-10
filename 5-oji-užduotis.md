@@ -8,7 +8,8 @@
 
 ## Užduoties formuluotė
 
-Visi konteineriai, kuriuos mes naudojome (`vector`, `string` ir t.t.) iki šiol, buvo **nuoseklaus tipo konteineriai** (_sequential containers_), t.y. jų elementų pirminė tvarka yra tokia, kokia mes tuos elementus sudėjome į konteinerius. Tačiau tam tikroms užduotims kito tipo konteineriai tinka labiau. Pasirinkite tinkamiausia konteinerį žemiau nurodytoms užduotims ir realizuokite programas:
+Iki šiol mūsų dažniausiai naudoti konteineriai (`vector`, `deque`, `list`) 
+yra **nuoseklaus tipo konteineriai** (_sequential containers_), t.y. jų elementų pirminė tvarka yra tokia, kokia mes tuos elementus sudėjome (naudodami pvz. `insert` ar `push_back()` metodus) į konteinerius. Tačiau tam tikroms užduotims kito tipo konteineriai yra labiau tinkami. Ši užduotis 
 
 1. Suskaičiuokite, kiek kartų kiekvienas skirtingas žodis pasikartoja tekste (tekstą galite paimti iš betkur, pvz. delfi.lt naujiena ar Hario Poterio knyga) ir output'e (ekrane, ar išoriniame faile) atspausdinkite žodžius, kurie pasikartojo dažniau negu 1 kartą ir kiek kartų jie pasikartojo.
 2. Tram param
