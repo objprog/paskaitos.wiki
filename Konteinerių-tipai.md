@@ -1,4 +1,4 @@
-# Konteinerių tipai
+# Konteinerių kategorijos
 
 - C++ standartinė (šablonų) biblioteka [STL](https://en.wikipedia.org/wiki/Standard_Template_Library) turi paruošusi daugiau nei tuziną skirtingų konteinerių tipų, kurie gali būti naudojami skirtingose situacijose. 
 - Galima išskirti tris pagrindines konteinerių kategorijas: 
