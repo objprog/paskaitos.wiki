@@ -2,7 +2,7 @@
 
 - C++ standartinė (šablonų) biblioteka [STL](https://en.wikipedia.org/wiki/Standard_Template_Library) turi paruošusi daugiau nei tuziną skirtingų konteinerių tipų, kurie gali būti naudojami skirtingose situacijose. 
 - Galima išskirti tris pagrindines konteinerių kategorijas: 
-   - **sekos konteineriai** (_sequence containers_)
+   - **sekos konteineriai** (_sequence containers_) yra tokie, kuriose išlaikoma elementų tvarka konteineryje. Šipo tipo konteinerių išskirtinė charakteristika yra tai, kad galite pasirinkti, kur įterpti (_insert'inti_) konkretų elementą. Natūralus tokio konteinerio pavyzdys yra masyvas, kurio elementai yra tokioje tvarkoje, kokia juos įterpėte.
      - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
      - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
      - [std::array](http://en.cppreference.com/w/cpp/container/array)
