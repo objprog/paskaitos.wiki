@@ -5,6 +5,7 @@
 * [[2-oji užduotis]]
 * [[3-oji užduotis]]
 * [[4-oji užduotis]]
+* [[5-oji užduotis
 
 
 **Efektyvumo analizė**
