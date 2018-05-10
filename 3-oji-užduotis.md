@@ -4,6 +4,8 @@
 
 - [Užduoties formuluotė (ir motyvacija)](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
+- [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
+- [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 
 <a name="formuluote"/>
 
@@ -106,3 +108,15 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 5. Realizuokite visus logiškus (ir tik juos!) operatorius Jūsų `Studentas` klasei. Nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programoje - juk Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams!
 6. Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
 7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją galima ir __būtina__ patobulinti.
+
+
+<a name="reik-versijai-1.0"/>
+
+## Reikalavimai versijai (v1.0) (__Terminas__: 2018-05-31)
+
+8. Realizuokite [Unit Testus](https://github.com/objprog/praktika/wiki/Unit-testing).
+9. Galutinėje versijoje turi būti pateikta:
+   - Tvarkinga github repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE "šiukšlių".
+   - README.md faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
+   - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame README.md faile.
+   - Parengta įdiegimo instrukcija, t.y. paruoštas make Makefile (Unix OS atveju) arba cmake CMakeLists.txt (bet kokiai OS).
