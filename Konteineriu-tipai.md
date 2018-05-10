@@ -1,7 +1,7 @@
 # Konteinerių tipai
 
 - C++ standartinė (šablonų) biblioteka [STL](https://en.wikipedia.org/wiki/Standard_Template_Library) turi paruošusi daugiau nei tuziną skirtingų konteinerių tipų, kurie gali būti naudojami skirtingose situacijose. 
-- Galima išskirti tris pagrindinių konteinerių kategorijų: 
+- Galima išskirti tris pagrindines konteinerių kategorijas: 
    - **sekos konteineriai** (_sequence containers_)
      - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
      - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
