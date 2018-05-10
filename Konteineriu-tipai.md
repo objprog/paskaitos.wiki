@@ -9,7 +9,7 @@
      - [std::list](http://en.cppreference.com/w/cpp/container/list)
      - [std::forward_list](http://en.cppreference.com/w/cpp/container/forward_list)
      - [std::basic_string](http://en.cppreference.com/w/cpp/string/basic_string)
-   - **asociaciatyvūs konteineriai** (_associative containers_)
+   - **asociaciatyvūs konteineriai** (_associative containers_) yra tokie, kurie automatiškai rūšiuoja jų įvestis metu, t.y., kai šie elementai yra įterpiami į konteinerį. Pagal numatytuosius nustatymus asociatyvūs konteineriai palygina elementus naudodami operatorių - `operator<`.
      - [std::set](http://en.cppreference.com/w/cpp/container/set)
      - [std::multiset](http://en.cppreference.com/w/cpp/container/multiset)
      - [std::map](http://en.cppreference.com/w/cpp/container/map)
