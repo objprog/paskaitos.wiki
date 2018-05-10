@@ -4,7 +4,6 @@
 
 - [Užduoties formuluotė (ir motyvacija)](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
-- [Priedas: Naujos git repozicijos kūrimas senosios pagrindu](#nauja-git-repozicija)
 
 <a name="formuluote"/>
 
@@ -107,15 +106,3 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 5. Realizuokite visus logiškus (ir tik juos!) operatorius Jūsų `Studentas` klasei. Nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programoje - juk Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams!
 6. Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
 7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją galima ir __būtina__ patobulinti.
-
-<a name="nauja-git-repozicija"/>
-
-## Priedas: Naujos git repozicijos kūrimas senosios pagrindu
-
-1. Nusikloninate (__clone__) Jūsų pačių antrojo darbo repoziciją __su pilna git istorija__ į PC:                                         
-   - `git clone https://github.com/USERNAME/FIRST-REPOSITORY.git`
-   - Nusikopijuojate katalogą (folder'į) kuriame buvo atliekamas antrasis darbas su Git repozicija į naują katalogą. 
-2. Susikuriate [github.com](github.com) trečiąjam darbui skirtą __naują tuščią__ repoziciją: `https://github.com/USERNAME/SECOND-REPOSITORY`
-3. Susiejate __1-ąjame žingsnyje__ nusiklonintą/nusikopijuotą 2-ojo darbo repoziciją su __2-ąjame žingsnyje__ susikurta nauja repozicija, t.y. pakeičiame github adresą į naują repoziciją:                                  `git remote set-url origin https://github.com/USERNAME/SECOND-REPOSITORY.git`
-
-Išsamiau dėl 3-ojo žingsnio galite paskaityti: https://help.github.com/articles/changing-a-remote-s-url/
