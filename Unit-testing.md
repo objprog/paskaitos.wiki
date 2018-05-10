@@ -15,7 +15,7 @@
 
 # CLion ir Unit Testing'as  
 
-Gera žinia, kad **CLion** yra integravęs [3 labai populiarius](https://blog.jetbrains.com/clion/2017/09/clion-2017-3-eap-boost-test-support/) [Unit Testing'o C++ framework'us](https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#C++): [Google Test](https://github.com/google/googletest), [Boost.Test](https://www.boost.org/doc/libs/1_65_1/libs/test/doc/html/index.html) ir [Catch](https://github.com/catchorg/Catch2).
+Gera žinia, kad **CLion** yra integravęs [3 labai populiarius](https://blog.jetbrains.com/clion/2017/09/clion-2017-3-eap-boost-test-support/) Unit Testing'o [C++ framework'us](https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#C++): [Google Test](https://github.com/google/googletest), [Boost.Test](https://www.boost.org/doc/libs/1_65_1/libs/test/doc/html/index.html) ir [Catch](https://github.com/catchorg/Catch2).
 
 - Plačiau apie tai galite paskaityti: https://www.jetbrains.com/clion/features/unit-testing.html
 - O taip pat žvilgtelėti: 
