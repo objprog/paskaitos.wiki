@@ -1,0 +1,20 @@
+# Konteinerių tipai
+
+- C++ standartinė (šablonų) biblioteka [STL](https://en.wikipedia.org/wiki/Standard_Template_Library) turi paruošusi daugiau nei tuziną skirtingų konteinerių tipų, kurie gali būti naudojami skirtingose situacijose. 
+- Galima išskirti tris pagrindinių konteinerių kategorijų: 
+   - **sekos konteineriai** (_sequence containers_)
+     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
+     - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
+     - [std::array](http://en.cppreference.com/w/cpp/container/array)
+     - [std::list](http://en.cppreference.com/w/cpp/container/list)
+     - [std::forward_list](http://en.cppreference.com/w/cpp/container/forward_list)
+     - [std::basic_string](http://en.cppreference.com/w/cpp/string/basic_string)
+   - **asociaciatyvūs konteineriai** (_associative containers_)
+     - [std::set](http://en.cppreference.com/w/cpp/container/set)
+     - [std::multiset](http://en.cppreference.com/w/cpp/container/multiset)
+     - [std::map](http://en.cppreference.com/w/cpp/container/map)
+     - [std::multimap](http://en.cppreference.com/w/cpp/container/multimap)
+   - **konteineriai adapteriai** (_container adapters_) 
+     - [std::stack](http://en.cppreference.com/w/cpp/container/stack)
+     - [std::queue](http://en.cppreference.com/w/cpp/container/queue)
+     - [std::priority_queue](https://en.cppreference.com/w/cpp/container/priority_queue)
