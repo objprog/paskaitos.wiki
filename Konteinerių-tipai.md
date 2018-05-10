@@ -14,7 +14,7 @@
      - [std::multiset](http://en.cppreference.com/w/cpp/container/multiset)
      - [std::map](http://en.cppreference.com/w/cpp/container/map)
      - [std::multimap](http://en.cppreference.com/w/cpp/container/multimap)
-   - **konteineriai adapteriai** (_container adapters_) 
+   - **konteineriai adapteriai** (_container adapters_) yra specialūs adaptuoti konteineriai, skirti tam tikro tipo uždaviniams atlikti efektyviai. Įdomi šio tipo konteinerių ypatybė yra tai, kad galite pasirinkti, kurį sekos tipo konteinerį norite naudoti kaip jų realizacijos pagrindą.
      - [std::stack](http://en.cppreference.com/w/cpp/container/stack)
      - [std::queue](http://en.cppreference.com/w/cpp/container/queue)
      - [std::priority_queue](https://en.cppreference.com/w/cpp/container/priority_queue)
