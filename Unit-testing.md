@@ -8,7 +8,7 @@
 
 - Norint nustatyti problemas kūrimo (_developinimo_) pradžioje
 - Palengvina kodo atnaujinimą
-  - Padeda pertvarkant ir atnaujinant kodą nesijaudinant dėl programos funkcijų pažeidimo.
+  - Padeda pertvarkant ir atnaujinant kodą nesijaudinti dėl programos funkcijų pažeidimo.
 - Supaprastina kodo integravimą
   - Padeda lengviau parašyti integravimo testus
 - Gali būti naudojamas kaip formalus projekto dizainas, t.y. pirma parašote testus, ko tikitės iš tam tikrų funkcijų, o tik vėliau jas realizuojate. Ši koncepcija vadinama: [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development)
