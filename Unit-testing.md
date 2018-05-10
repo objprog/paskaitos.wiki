@@ -1,6 +1,6 @@
 # Kas yra Unit Testing?
 
-- **Unit Testing** - tai programinės įrangos testavimo metodas, pagal kurį testuojami atskiri programinio kodo blokai (unit'ai), kurių metu yra siekiama nustatyti, ar tie unit'ai veikia teisingai ir yra tinkami naudoti programoje.
+- **Unit Testing** - tai programinės įrangos testavimo metodas, pagal kurį testuojami atskiri programinio kodo blokai (unit'ai, dažniausiai tai yra **funkcijos**), kurių metu yra siekiama nustatyti, ar tie unit'ai veikia teisingai ir yra tinkami naudoti programoje.
 - Unit Testing'as užtikrina, kad visas kodas atitinka dizaino specifikacijas ir elgiasi, taip kaip buvu numatyta.
 - Jo tikslas - atskirti kiekvieną reikšmingą programos dalį ir parodyti, kad atskiros dalys veikia teisingai.
 
@@ -11,7 +11,7 @@
   - Padeda pertvarkant ir atnaujinant kodą nesijaudinant dėl programos funkcijų pažeidimo.
 - Supaprastina kodo integravimą
   - Padeda lengviau parašyti integravimo testus
-- Gali būti naudojamas kaip formalus projekto dizainas.
+- Gali būti naudojamas kaip formalus projekto dizainas, t.y. pirma parašote testus, ko tikitės iš tam tikrų funkcijų, o tik vėliau jas realizuojate. Ši koncepcija vadinama: [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development)
 
 # CLion ir Unit Testing'as  
 
