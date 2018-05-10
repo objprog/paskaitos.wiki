@@ -18,3 +18,19 @@
      - [std::stack](http://en.cppreference.com/w/cpp/container/stack)
      - [std::queue](http://en.cppreference.com/w/cpp/container/queue)
      - [std::priority_queue](https://en.cppreference.com/w/cpp/container/priority_queue)
+
+<!--- 
+Pavadinimas    |    Tipas      |   Aprašymas |
+| ------------- |---------------| ------------- |
+ vector         | Nuoseklus     | Dynamic array
+ deque          | Nuoseklus     | Double-ended queue
+ list           | Nuoseklus     | Linear list
+ map            | Associative   | Collection of key/value pairs in which each key is associated with exactly one 
+ value
+ multimap       | Associative   | Collection of key/value pairs in which each key may be associated with more than one value
+ multiset       | Associative   | Collection in which each element is not necessarily unique
+ priority_queue | Adaptor       | Priority queue
+ queue          | Adaptor       | Queue
+ set            | Associative   | Collection in which each element is unique
+ stack          | Adaptor       | Stack
+-->
