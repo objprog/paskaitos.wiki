@@ -1,5 +1,5 @@
-# Objektinio programavimo praktinių darbų wiki 
+# Objektinio programavimo paskaitų wiki 
 
-> `C++` __praktines užduotis__ rinkitės iš dešinėje esančio meniu.
+> `C++` __praktines užduotis ir teorinę medžiagą__ rinkitės iš dešinėje esančio meniu.
 
 > `Git` dominančias temas taip pat rasite dešinėje esančiame meniu.
