@@ -114,7 +114,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 ## Reikalavimai versijai (v0.5) (__Terminas__: 2018-05-31)
 
-8. __Bus suformuluota kitą antradienį iš paveldėjimo (_inheritance_) tematikos.__
+8. __Bus suformuluota iš paveldėjimo (_inheritance_) tematikos.__
 
 <a name="reik-versijai-1.0"/>
 
