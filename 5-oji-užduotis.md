@@ -1,4 +1,4 @@
-# Asociatyvių konteinerių panaudojimas
+# Asociatyvūs konteineriai
 
 ## Turinys
 
