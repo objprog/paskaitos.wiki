@@ -114,14 +114,14 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 ## Reikalavimai versijai (v0.5) (__Terminas__: 2018-05-31)
 
-Bus suformuluota kitą antradienį iš paveldėjimo (_inheritance_) tematikos.
+8. __Bus suformuluota kitą antradienį iš paveldėjimo (_inheritance_) tematikos.__
 
 <a name="reik-versijai-1.0"/>
 
 ## Reikalavimai versijai (v1.0) (__Terminas__: 2018-05-31)
 
-8. Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/praktika/wiki/Unit-testing).
-9. Galutinėje versijoje turi būti pateikta:
+9. Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/praktika/wiki/Unit-testing).
+10. Galutinėje versijoje turi būti pateikta:
    - Tvarkinga github repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE "šiukšlių".
    - README.md faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
    - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame README.md faile.
