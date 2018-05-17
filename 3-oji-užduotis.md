@@ -5,6 +5,7 @@
 - [Užduoties formuluotė (ir motyvacija)](#formuluote)
 - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
 - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
+- [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
 - [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 
 <a name="formuluote"/>
