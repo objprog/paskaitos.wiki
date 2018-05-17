@@ -110,6 +110,12 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją galima ir __būtina__ patobulinti.
 
 
+<a name="reik-versijai-0.5"/>
+
+## Reikalavimai versijai (v0.5) (__Terminas__: 2018-05-31)
+
+Bus suformuluota kitą antradienį iš paveldėjimo (_inheritance_) tematikos.
+
 <a name="reik-versijai-1.0"/>
 
 ## Reikalavimai versijai (v1.0) (__Terminas__: 2018-05-31)
