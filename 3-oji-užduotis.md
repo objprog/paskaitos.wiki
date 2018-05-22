@@ -114,7 +114,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 ## Reikalavimai versijai (v1.0) (__Terminas__: 2018-05-31)
 
-8. Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/praktika/wiki/Unit-testing).
+8. Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/praktika/wiki/Unit-testing). Užtenka pademonstruoti, kad supratote, kam jie reikalingi, t.y. užtenka kelių testų.
 9. Galutinėje versijoje turi būti pateikta:
    - Tvarkinga github repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE "šiukšlių".
    - README.md faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
