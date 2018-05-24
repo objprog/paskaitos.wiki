@@ -108,7 +108,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 5. Realizuokite visus logiškus (ir tik juos!) operatorius Jūsų `Studentas` klasei. Nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programoje - juk Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams!
 6. Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
-7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją galima ir __būtina__ patobulinti.
+7. Jeigu atliekant [2-ojo darbo 14-ą užduotį](https://github.com/objprog/praktika/wiki/2-oji-u%C5%BEduotis#reik-versijai-0.5) nenaudojote `std::partition` ar `std::stable_partition` tuomet Jūsų turimą studentų dalijimo į dvi grupes realizaciją __būtina__ patobulinti.
 
 <a name="reik-versijai-1.0"/>
 
