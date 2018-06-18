@@ -126,5 +126,5 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 ## Reikalavimai versijai (v2.0) : Egzamino užduotys
 
 10. Vietoje Jūsų turimos vienos `Studentas` (ar kažkaip kitaip pavadintos) klasės sukurkite dvi: __bazinę__ klasę, skirtą bendrai aprašyti _žmogų_ ir tuomet iš jos išvestinę (__derived__) klasę - `Studentas`.
-11. Padarykite, kad žmogui skirta klasė __bazinė__ klasė būtų abstrakčioji klasė, t.y. nebūtų galima sukurti žmogaus tipo objektų, o tik objektus gautus iš jos išvestinių klasių.
+11. Padarykite, kad žmogui skirta __bazinė__ klasė būtų abstrakčioji klasė, t.y. nebūtų galima sukurti žmogaus tipo objektų, o tik objektus gautus iš jos išvestinių klasių.
 
