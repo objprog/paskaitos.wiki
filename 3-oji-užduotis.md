@@ -123,6 +123,6 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-2.0"/>
 
-## Reikalavimai versijai (v2.0) (__Terminas__: Egzamino data)
+## Reikalavimai versijai (v2.0) : Egzamino užduotys
 
-10. __Bus suformuluota iš paveldėjimo (_inheritance_) tematikos.__
+10. Vietoje Jūsų turimos vienos `Studentas` (ar kažkaip kitaip pavadintos) klasės sukurkite dvi: __bazinę__ klasę, skirtą bendrai aprašyti _žmogų_ ir tuomet iš jos išvestinę (__derived__) klasę - `Studentas`.
